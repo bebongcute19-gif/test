@@ -11,5 +11,6 @@ public class Main {
 
         System.out.println("test");
         System.out.println("áđâsd");
+        System.out.println("fsdfs");
     }
 }
