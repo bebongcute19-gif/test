@@ -10,6 +10,6 @@ public class Main {
         System.out.println(b);
 
         System.out.println("test");
-
+        System.out.println("áđâsd");
     }
 }
